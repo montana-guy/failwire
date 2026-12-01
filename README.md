@@ -1,4 +1,5 @@
 <p align="center"><img src="docs/banner.webp" alt="failwire: when one model fails, the wire holds" width="100%"></p>
+<p align="center"><img src="docs/demo-split.gif" alt="failwire demo — two providers down, zero failed requests" width="100%"></p>
 
 # failwire
 
