@@ -1,0 +1,6 @@
+data/
+failwire.config.json
+__pycache__/
+*.pyc
+.env
+.claude/
