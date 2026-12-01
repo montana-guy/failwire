@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="58%" r="80%">
+      <stop offset="0%" stop-color="#1a0b2e"/>
+      <stop offset="55%" stop-color="#0a0614"/>
+      <stop offset="100%" stop-color="#020104"/>
+    </radialGradient>
+    <radialGradient id="flash" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="18%" stop-color="#fff3b0" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#ff7a00" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ff2d55" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#d9f7ff"/>
+      <stop offset="52%" stop-color="#5ad1ff"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="cable" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a3f4b"/>
+      <stop offset="50%" stop-color="#11131a"/>
+      <stop offset="100%" stop-color="#2a2e38"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="bigglow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000" opacity="0.35"/>
+    </pattern>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#2b1650" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- backdrop -->
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <g opacity="0.55" transform="translate(0 420) scale(1 0.5)">
+    <rect width="1280" height="460" fill="url(#grid)"/>
+  </g>
+  <rect y="418" width="1280" height="2" fill="#ff2d9b" opacity="0.6" filter="url(#glow)"/>
+
+  <!-- wordmark with glitch split -->
+  <g font-family="'Segoe UI Black','Arial Black',Impact,sans-serif" font-weight="900" font-size="168"
+     letter-spacing="-6" text-anchor="middle">
+    <text x="634" y="232" fill="#ff2d9b" opacity="0.85">failwire</text>
+    <text x="646" y="226" fill="#00e5ff" opacity="0.85">failwire</text>
+    <text x="640" y="229" fill="url(#chrome)" filter="url(#glow)">failwire</text>
+  </g>
+  <!-- glitch slices -->
+  <rect x="290" y="150" width="240" height="7" fill="#00e5ff" opacity="0.7"/>
+  <rect x="760" y="196" width="190" height="5" fill="#ff2d9b" opacity="0.7"/>
+  <rect x="520" y="118" width="90" height="4" fill="#ffffff" opacity="0.6"/>
+
+  <!-- main cable, snapped in the middle -->
+  <g>
+    <path d="M-20 470 C 250 470, 420 470, 586 462" stroke="url(#cable)" stroke-width="26" fill="none" stroke-linecap="round"/>
+    <path d="M694 478 C 860 470, 1030 470, 1300 470" stroke="url(#cable)" stroke-width="26" fill="none" stroke-linecap="round"/>
+    <path d="M-20 470 C 250 470, 420 470, 586 462" stroke="#00e5ff" stroke-width="3" fill="none" filter="url(#glow)" opacity="0.9"/>
+    <path d="M694 478 C 860 470, 1030 470, 1300 470" stroke="#00e5ff" stroke-width="3" fill="none" filter="url(#glow)" opacity="0.9"/>
+    <!-- frayed copper ends -->
+    <g stroke="#ffb347" stroke-width="3" stroke-linecap="round" filter="url(#glow)">
+      <path d="M586 462 l18 -10 M588 466 l20 2 M586 470 l14 14 M584 458 l10 -20"/>
+      <path d="M694 478 l-18 10 M692 474 l-20 -4 M694 470 l-12 -16 M696 482 l-8 18"/>
+    </g>
+  </g>
+
+  <!-- arc + explosion at the break -->
+  <circle cx="640" cy="470" r="150" fill="url(#flash)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+    <path d="M604 460 L 622 448 L 630 476 L 648 452 L 656 482 L 676 476" stroke="#ffffff" stroke-width="4"/>
+    <path d="M606 468 L 618 490 L 636 466 L 652 498 L 674 480" stroke="#fff3b0" stroke-width="2.5"/>
+  </g>
+  <!-- sparks -->
+  <g stroke-linecap="round" filter="url(#glow)">
+    <path d="M640 470 l-70 -86" stroke="#ffd166" stroke-width="3"/>
+    <path d="M640 470 l40 -104" stroke="#ffffff" stroke-width="2.5"/>
+    <path d="M640 470 l96 -60" stroke="#ff9f1c" stroke-width="3"/>
+    <path d="M640 470 l-110 -24" stroke="#ffd166" stroke-width="2"/>
+    <path d="M640 470 l120 10" stroke="#ffffff" stroke-width="2"/>
+    <path d="M640 470 l-60 70" stroke="#ff9f1c" stroke-width="2.5"/>
+    <path d="M640 470 l70 64" stroke="#ffd166" stroke-width="2"/>
+    <path d="M640 470 l-8 -130" stroke="#ff9f1c" stroke-width="1.8"/>
+  </g>
+  <g fill="#fff3b0" filter="url(#glow)">
+    <circle cx="548" cy="370" r="3"/><circle cx="690" cy="350" r="2.5"/><circle cx="752" cy="402" r="3"/>
+    <circle cx="512" cy="440" r="2"/><circle cx="772" cy="486" r="2.5"/><circle cx="566" cy="556" r="3"/>
+    <circle cx="720" cy="548" r="2"/><circle cx="628" cy="326" r="2"/>
+  </g>
+
+  <!-- the bypass: current reroutes around the break -->
+  <path d="M500 468 C 520 600, 760 600, 780 474" stroke="#ff2d9b" stroke-width="5" fill="none"
+        stroke-linecap="round" filter="url(#bigglow)"/>
+  <path d="M500 468 C 520 600, 760 600, 780 474" stroke="#ffffff" stroke-width="1.6" fill="none"
+        stroke-dasharray="2 12" stroke-linecap="round"/>
+  <g fill="#ff2d9b" filter="url(#glow)">
+    <circle cx="500" cy="468" r="7"/><circle cx="780" cy="474" r="7"/>
+  </g>
+
+  <!-- tagline -->
+  <text x="640" y="306" text-anchor="middle" font-family="Consolas,'JetBrains Mono',monospace"
+        font-size="26" letter-spacing="6" fill="#e6dcff">WHEN ONE MODEL FAILS, THE WIRE HOLDS</text>
+
+  <!-- HUD corners -->
+  <g stroke="#00e5ff" stroke-width="2" fill="none" opacity="0.8">
+    <path d="M28 70 V28 H70"/><path d="M1252 70 V28 H1210"/>
+    <path d="M28 570 V612 H70"/><path d="M1252 570 V612 H1210"/>
+  </g>
+  <g font-family="Consolas,'JetBrains Mono',monospace" font-size="15" fill="#7c6bb0">
+    <text x="44" y="56">deepseek ✕ 429</text>
+    <text x="44" y="600">→ rerouted: ollama · 212ms</text>
+    <text x="1236" y="56" text-anchor="end">auto-failover · zero deps</text>
+    <text x="1236" y="600" text-anchor="end">python -m failwire</text>
+  </g>
+
+  <!-- scanlines over everything -->
+  <rect width="1280" height="640" fill="url(#scan)" opacity="0.45"/>
+</svg>
