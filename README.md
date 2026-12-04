@@ -3,6 +3,8 @@
 
 # failwire
 
+[![Release](https://img.shields.io/github/v/release/montana-guy/failwire)](https://github.com/montana-guy/failwire/releases/tag/v0.1.0)
+
 One local AI endpoint, many providers. If one is rate-limited, out of credit, or down,
 failwire moves your request to the next one automatically. A live dashboard shows what
 answered, what failed, tokens used, and estimated cost.
